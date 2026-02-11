@@ -17,7 +17,7 @@
 
 2. **الدخول للمجلد:**
    ```cmd
-   cd noxa
+   cd NOXA
    ```
 
 3. **التثبيت التلقائي:**
@@ -43,7 +43,7 @@
 1. **تحميل الأداة:**
    ```bash
    git clone https://github.com/NOXDEVPLOER/NOXA.git
-   cd noxa
+   cd NOXA
    ```
 
 2. **منح الصلاحيات والتثبيت:**
@@ -77,7 +77,7 @@
 
 2. **الدخول للمجلد:**
    ```bash
-   cd noxa
+   cd NOXA
    ```
 
 3. **التثبيت (مهم جداً):**

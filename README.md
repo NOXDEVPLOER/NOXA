@@ -41,7 +41,7 @@
 1. استنسخ المستودع:
    ```cmd
    git clone https://github.com/NOXDEVPLOER/NOXA.git
-   cd noxa
+   cd NOXA
    ```
 2. شغل سكريبت التثبيت:
    ```cmd
@@ -56,7 +56,7 @@
 1. استنسخ المستودع:
    ```bash
    git clone https://github.com/NOXDEVPLOER/NOXA.git
-   cd noxa
+   cd NOXA
    ```
 2. اجعل ملف التثبيت قابلاً للتنفيذ وشغله:
    ```bash
