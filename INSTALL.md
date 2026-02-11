@@ -11,9 +11,9 @@
 1. **تحميل الأداة:**
    افتح موجه الأوامر (CMD) أو PowerShell واكتب الأمر التالي:
    ```cmd
-   git clone https://github.com/USERNAME/noxa.git
+   git clone https://github.com/NOXDEVPLOER/NOXA.git
    ```
-   *(استبدل USERNAME باسم حسابك على GitHub)*
+
 
 2. **الدخول للمجلد:**
    ```cmd
@@ -42,7 +42,7 @@
 
 1. **تحميل الأداة:**
    ```bash
-   git clone https://github.com/USERNAME/noxa.git
+   git clone https://github.com/NOXDEVPLOER/NOXA.git
    cd noxa
    ```
 
@@ -72,7 +72,11 @@
 
 2. **تحميل الأداة:**
    ```bash
-   git clone https://github.com/USERNAME/noxa.git
+   git clone https://github.com/NOXDEVPLOER/NOXA.git
+   ```
+
+2. **الدخول للمجلد:**
+   ```bash
    cd noxa
    ```
 

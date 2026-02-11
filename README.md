@@ -38,7 +38,7 @@
 ### Windows
 1. استنسخ المستودع:
    ```cmd
-   git clone https://github.com/your-repo/noxa.git
+   git clone https://github.com/NOXDEVPLOER/NOXA.git
    cd noxa
    ```
 2. شغل سكريبت التثبيت:
@@ -53,7 +53,7 @@
 ### Linux / macOS
 1. استنسخ المستودع:
    ```bash
-   git clone https://github.com/your-repo/noxa.git
+   git clone https://github.com/NOXDEVPLOER/NOXA.git
    cd noxa
    ```
 2. اجعل ملف التثبيت قابلاً للتنفيذ وشغله:
